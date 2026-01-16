@@ -1,0 +1,5 @@
+path: c:/Users/Danila/Desktop/labcv/lab3/trubi_train
+train: c:/Users/Danila/Desktop/labcv/lab3/splits/train.txt
+val: c:/Users/Danila/Desktop/labcv/lab3/splits/val.txt
+nc: 1
+names: [tube]
